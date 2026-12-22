@@ -9,7 +9,7 @@ services:
       timeout: 2s
       retries: 10
   dynamo-init:
-    image: amazon/aws-cli:2.42.1@sha256:b0102d2269f87d8531d931c1a59e248101ace586886e6c077058d94c1c37b846
+    image: amazon/aws-cli:2.44.5@sha256:ac9e777bb646806860458cb4f10d89301e3208f3c0e8d44dc20fc47af12d0835
     depends_on:
       moto:
         condition: service_healthy
