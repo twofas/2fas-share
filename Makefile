@@ -17,6 +17,7 @@ license-headers-fix:
          -ignore 'docker-compose*.yml' \
          -ignore 'frontend/.pnp.loader.mjs' \
          -ignore 'frontend/.yarn/**' \
+         -ignore 'frontend/node_modules/**' \
          -ignore 'frontend/2fas-share-frontend/eslint.config.mjs' \
          -ignore 'frontend/dist/**' \
          -ignore 'frontend/open-source-licenses.html' \
@@ -31,6 +32,7 @@ check-license-headers:
          -ignore 'docker-compose*.yml' \
          -ignore 'frontend/.pnp.loader.mjs' \
          -ignore 'frontend/.yarn/**' \
+         -ignore 'frontend/node_modules/**' \
          -ignore 'frontend/2fas-share-frontend/eslint.config.mjs' \
          -ignore 'frontend/dist/**' \
          -ignore 'frontend/open-source-licenses.html' \

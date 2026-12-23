@@ -1,5 +1,6 @@
 frontend/.pnp.cjs
 frontend/.pnp.loader.mjs
+frontend/node_modules
 frontend/.yarn/install-state.gz
 frontend/.yarn/unplugged
 
